@@ -11,9 +11,9 @@ steps:
     publishJUnitResults: true
 - task: TomcatDeployment@1
   inputs:
-    TomcatUrl: 'http://32.237.99.158:8080/'
+    TomcatUrl: '$(url)'
     Username: 'tomcat'
-    Password: 'admin@123'
+    Password: '$(pass)'
     Warfile: 'target/myweb.war'
     Context: '/myapp'
     ServerVersion: '7OrAbove'
