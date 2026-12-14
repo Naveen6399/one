@@ -14,7 +14,7 @@ steps:
     TomcatUrl: 'http://32.237.99.158:8080/'
     Username: 'tomcat'
     Password: 'admin@123'
-    Warfile: 'target/*.war'
+    Warfile: 'target/myweb.war'
     Context: '/myapp'
     ServerVersion: '7OrAbove'
     testResultsFiles: '**/surefire-reports/TEST-*.xml'
