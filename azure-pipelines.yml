@@ -9,6 +9,14 @@ steps:
   inputs:
     mavenPomFile: 'pom.xml'
     publishJUnitResults: true
+- task: TomcatDeployment@1
+  inputs:
+    TomcatUrl: 'http://32.237.99.158:8080/'
+    Username: 'tomcat'
+    Password: 'admin@123'
+    Warfile: 'target/*.war'
+    Context: '/myapp'
+    ServerVersion: '7OrAbove'
     testResultsFiles: '**/surefire-reports/TEST-*.xml'
     javaHomeOption: 'JDKVersion'
     mavenVersionOption: 'Default'
